@@ -358,7 +358,6 @@ public:
         double saldoAtual = obterSaldoInterno();
         double valorDisponivel = saldoAtual + limiteChequeEspecial;
 
-        // A pequena tolerancia neutraliza residuos de representacao IEEE-754.
         if (valor > valorDisponivel + 1e-9)
         {
             registrarTransacao("Saque de " + formatarValor(valor) +
